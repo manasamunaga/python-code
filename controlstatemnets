@@ -1,0 +1,10 @@
+a = 60
+b = 80
+c = 90
+
+if a > b and a > c:
+    print("A is the highest value")
+elif b > a and b > c:
+    print("B is the highest value")
+else:
+    print("C is the highest value")

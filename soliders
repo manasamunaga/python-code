@@ -1,0 +1,4 @@
+n=100
+while(100 <= 1):
+    print("Soldier", n)
+    n += 1
