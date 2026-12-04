@@ -6,3 +6,4 @@ for i in name:
     else:
         count[i]=1
 print(count)
+print(count)
